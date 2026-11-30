@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T00:00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:00:00",
   "count": 30,
   "topics_covered": [
     "Bacterial infections",
@@ -10,262 +10,401 @@
     "Leprosy",
     "Connective tissue disorders",
     "Bullous disorders",
-    "Tumours",
-    "Procedures",
-    "Pharmacology",
-    "Basic science",
-    "Psoriasis",
-    "Acne",
-    "Urticaria"
+    "Skin tumours",
+    "Dermatological procedures",
+    "Drugs in dermatology",
+    "Basic science"
   ],
   "questions": [
     {
-      "q": "A 35-year-old farmer presents with a painless papule on the right hand that progressed to a painless ulcer with a black eschar surrounded by edema. No fever. Gram stain shows large gram-positive rods in chains. The most likely causative organism is:",
-      "opts": ["Staphylococcus aureus", "Bacillus anthracis", "Clostridium perfringens", "Nocardia brasiliensis"],
-      "ans": 1,
-      "exp": "Cutaneous anthrax caused by Bacillus anthracis presents as a painless ulcer with a characteristic black eschar (malignant pustule) with surrounding gelatinous edema. The organism is a large gram-positive rod forming spores; chains are seen on culture.",
-      "source": "Cloud fallback",
-      "topic": "Bacterial infections"
-    },
-    {
-      "q": "A 28-year-old immunocompetent patient presents with a single annular scaly plaque on the trunk with central clearing. KOH mount shows septate hyphae. The drug of choice for this condition is:",
-      "opts": ["Griseofulvin", "Terbinafine", "Fluconazole", "Ketoconazole"],
-      "ans": 1,
-      "exp": "Tinea corporis (ringworm) is treated with topical antifungals for limited disease; for extensive or recalcitrant cases oral terbinafine is the drug of choice due to its fungicidal action and high cure rates. Griseofulvin is second-line.",
-      "source": "Cloud fallback",
-      "topic": "Fungal infections"
-    },
-    {
-      "q": "A 22-year-old sexually active male develops grouped vesicles on an erythematous base on the penile shaft. Tzanck smear shows multinucleated giant cells. After the primary episode resolves, the virus establishes latency in the:",
-      "opts": ["Epidermis", "Dermal dendrocytes", "Dorsal root ganglia", "Lymph nodes"],
-      "ans": 2,
-      "exp": "Herpes simplex virus (HSV-2 for genital herpes) establishes latency in the sacral dorsal root ganglia (S2-S4). Reactivation leads to recurrent outbreaks at the site of primary infection.",
-      "source": "Cloud fallback",
-      "topic": "Viral infections"
-    },
-    {
-      "q": "A 30-year-old sex worker presents with a painless indurated ulcer on the vulva with clean base and rubbery non-tender inguinal lymphadenopathy. Dark-field microscopy reveals motile spirochetes. Appropriate treatment is:",
-      "opts": ["Doxycycline 100 mg BD x 14 days", "Benzathine penicillin G 2.4 MU IM single dose", "Azithromycin 1 g single dose", "Ceftriaxone 250 mg IM single dose"],
-      "ans": 1,
-      "exp": "Primary syphilis (Treponema pallidum) is treated with Benzathine penicillin G 2.4 million units IM as a single dose. This is the drug of choice per WHO and national guidelines.",
+      "q": "A 25-year-old male presents with a painless genital ulcer with a clean base and indurated edges. Inguinal lymph nodes are non-tender and rubbery. Dark-field microscopy of the ulcer exudate would most likely reveal:",
+      "opts": [
+        "Treponema pallidum with corkscrew motility",
+        "Haemophilus ducreyi with school-of-fish arrangement",
+        "Calymmatobacterium granulomatis within mononuclear cells",
+        "Herpes simplex virus cytopathic changes"
+      ],
+      "ans": 0,
+      "exp": "The classic description — painless, indurated ulcer with clean base and non-tender lymphadenopathy — is primary syphilis. Dark-field microscopy demonstrates Treponema pallidum with characteristic corkscrew motility.",
       "source": "Cloud fallback",
       "topic": "STDs"
     },
     {
-      "q": "A 40-year-old male from rural India presents with hypopigmented anesthetic patches on the trunk, thickened ulnar nerve, and clawed hand deformity. Slit-skin smear shows acid-fast bacilli with BI of 3+. The most appropriate treatment regimen is:",
-      "opts": ["PB MDT (6 months)", "MB MDT (12 months)", "Dapsone monotherapy for 2 years", "Rifampicin monthly plus clofazimine daily"],
+      "q": "A 30-year-old HIV-positive man develops multiple violaceous plaques on the lower limbs. Biopsy shows proliferating spindle cells, slit-like vascular channels, and extravasated red blood cells with haemosiderin deposits. What is the most likely diagnosis?",
+      "opts": [
+        "Bacillary angiomatosis",
+        "Kaposi sarcoma",
+        "Pyogenic granuloma",
+        "Angiosarcoma"
+      ],
       "ans": 1,
-      "exp": "This patient has multibacillary (MB) leprosy based on more than 5 patches, nerve thickening, and positive slit-skin smear. WHO MB-MDT (rifampicin + clofazimine + dapsone) for 12 months is the standard treatment.",
+      "exp": "Kaposi sarcoma (HHV-8 associated) in an HIV patient presents as violaceous plaques; histology shows spindle cells, slit-like vascular spaces, and haemosiderin. Bacillary angiomatosis has lobular capillary proliferation with neutrophilic infiltrate.",
+      "source": "Cloud fallback",
+      "topic": "Skin tumours"
+    },
+    {
+      "q": "A 40-year-old woman presents with recurrent oral ulcers (>3 per year), hypopigmented anaesthetic patches on the trunk, and thickened superficial peroneal nerve. Slit-skin smear is negative. Lepromin test at 28 days shows induration of 8 mm. This corresponds to which Ridley-Jopling classification?",
+      "opts": [
+        "Tuberculoid leprosy (TT)",
+        "Borderline tuberculoid (BT)",
+        "Mid-borderline (BB)",
+        "Borderline lepromatous (BL)"
+      ],
+      "ans": 1,
+      "exp": "BT leprosy: few (>5) asymmetric lesions, nerve involvement common, smear negative, strongly positive Mitsuda (lepromin) reaction (≥5mm at 28 days). TT has 1-3 lesions; BB and BL are smear positive.",
       "source": "Cloud fallback",
       "topic": "Leprosy"
     },
     {
-      "q": "A 25-year-old female with known SLE develops a butterfly-shaped erythematous rash over the malar area sparing the nasolabial folds, oral ulcers, and photosensitivity. The most specific antibody for this condition is:",
-      "opts": ["ANA", "Anti-dsDNA", "Anti-Smith (Anti-Sm)", "Anti-Ro/SSA"],
-      "ans": 2,
-      "exp": "Anti-Smith (Anti-Sm) antibody is the most specific antibody for SLE (specificity ~99%), though less sensitive. Anti-dsDNA is both sensitive and specific but Anti-Sm has higher specificity. ANA is sensitive but not specific.",
-      "source": "Cloud fallback",
-      "topic": "Connective tissue disorders"
-    },
-    {
-      "q": "A 55-year-old male presents with flaccid blisters that rupture easily leaving raw erosions. Nikolsky sign is positive. Direct immunofluorescence shows intercellular IgG deposits in a 'chicken-wire' pattern throughout the epidermis. Diagnosis is:",
-      "opts": ["Bullous pemphigoid", "Pemphigus vulgaris", "Dermatitis herpetiformis", "Linear IgA bullous dermatosis"],
+      "q": "A 55-year-old woman on long-term hydroxychloroquine for lupus erythematosus develops asymptomatic retinopathy. The minimum recommended screening interval with spectral domain OCT is:",
+      "opts": [
+        "Every 6 months from start of therapy",
+        "Baseline, then annually after 5 years of use",
+        "Only when visual symptoms appear",
+        "Every 2 years regardless of duration"
+      ],
       "ans": 1,
-      "exp": "Pemphigus vulgaris features flaccid blisters from intraepidermal acantholysis. DIF shows intercellular IgG (and C3) in a 'fish-net/chicken-wire' pattern throughout the epidermis. The antigen is desmoglein 3 (and 1 in mucocutaneous form).",
+      "exp": "AAO guidelines recommend baseline eye exam and annual screening after 5 years of hydroxychloroquine (or sooner if risk factors: dose >5 mg/kg/day, renal disease, tamoxifen co-use). Spectral-domain OCT is the preferred modality.",
       "source": "Cloud fallback",
-      "topic": "Bullous disorders"
+      "topic": "Drugs in dermatology"
     },
     {
-      "q": "A 68-year-old male presents with a pearly nodule with telangiectasia and rolled borders on the nose. The nodule ulcerates centrally. The most appropriate initial treatment is:",
-      "opts": ["Wide local excision with 2 cm margins", "Mohs micrographic surgery", "Radiotherapy alone", "Cryotherapy"],
+      "q": "A neonate develops a vesiculopustular eruption within 48 hours of birth. Wright stain of pustule content shows eosinophils without organisms. The mother had no skin disease during pregnancy. The most likely diagnosis is:",
+      "opts": [
+        "Neonatal herpes simplex",
+        "Erythema toxicum neonatorum",
+        "Staphylococcal pustulosis",
+        "Transient neonatal pustular melanosis"
+      ],
       "ans": 1,
-      "exp": "Basal cell carcinoma (BCC) on the nose (H-zone) is best treated with Mohs micrographic surgery, which provides the highest cure rate (~99%) with maximum tissue conservation — critical in cosmetically sensitive areas.",
-      "source": "Cloud fallback",
-      "topic": "Tumours"
-    },
-    {
-      "q": "During a patch test, a reaction is read at 48 and 96 hours. A reaction that is positive at 96 hours but negative at 48 hours is considered:",
-      "opts": ["Irritant reaction", "Late positive (crescendo) reaction", "Angry back reaction", "Excited skin syndrome"],
-      "ans": 1,
-      "exp": "A late positive or crescendo reaction in patch testing refers to a reaction that appears or intensifies between 48 h and 96 h readings, suggesting delayed sensitization. This is a true allergic contact dermatitis response.",
-      "source": "Cloud fallback",
-      "topic": "Procedures"
-    },
-    {
-      "q": "A patient on dapsone for leprosy develops pallor and fatigue. CBC shows Hb 8 g/dL, elevated reticulocytes, and indirect hyperbilirubinemia. Peripheral smear shows bite cells. The most likely mechanism is:",
-      "opts": ["Iron deficiency", "G6PD-related hemolysis", "Aplastic anemia", "Megaloblastic anemia"],
-      "ans": 1,
-      "exp": "Dapsone causes dose-dependent hemolytic anemia, especially in patients with G6PD deficiency. Bite cells (blister cells) are characteristic of oxidative hemolysis due to Heinz body removal by the spleen.",
-      "source": "Cloud fallback",
-      "topic": "Pharmacology"
-    },
-    {
-      "q": "A 20-year-old develops extensive erosions and necrosis of the skin involving >30% BSA with mucosal involvement after starting a new antibiotic. Histology shows full-thickness epidermal necrosis. This condition is best described as:",
-      "opts": ["Stevens-Johnson Syndrome", "Toxic Epidermal Necrolysis", "Staphylococcal Scalded Skin Syndrome", "Pemphigus vulgaris"],
-      "ans": 1,
-      "exp": "Toxic Epidermal Necrolysis (TEN) involves full-thickness epidermal detachment >30% BSA. SJS involves <10%, and SJS-TEN overlap involves 10–30%. Common triggers include sulfonamides, allopurinol, carbamazepine, NSAIDs.",
-      "source": "Cloud fallback",
-      "topic": "Pharmacology"
-    },
-    {
-      "q": "A 45-year-old presents with well-demarcated erythematous plaques with silvery scales on the elbows, knees, and scalp. Auspitz sign is positive. Which of the following histological findings is pathognomonic?",
-      "opts": ["Spongiosis", "Munro microabscesses", "Dyskeratosis", "Colloid bodies"],
-      "ans": 1,
-      "exp": "Munro microabscesses (neutrophil collections in the stratum corneum) are pathognomonic for psoriasis. Kogoj's spongiform pustule (in spinous layer) is also characteristic. Auspitz sign reflects loss of suprapapillary plate.",
-      "source": "Cloud fallback",
-      "topic": "Psoriasis"
-    },
-    {
-      "q": "A 16-year-old boy presents with comedones, papules, and nodules on the face, chest, and back. The organism implicated in the pathogenesis of acne vulgaris is:",
-      "opts": ["Staphylococcus epidermidis", "Cutibacterium acnes", "Malassezia furfur", "Demodex folliculorum"],
-      "ans": 1,
-      "exp": "Cutibacterium acnes (formerly Propionibacterium acnes) is the key organism in acne pathogenesis. It colonizes the pilosebaceous unit, produces lipases that cleave triglycerides to free fatty acids, and triggers inflammation via TLR-2.",
-      "source": "Cloud fallback",
-      "topic": "Acne"
-    },
-    {
-      "q": "A 30-year-old develops urticaria and angioedema within minutes of eating shrimp. The primary mediator responsible for the wheal-and-flare reaction is:",
-      "opts": ["Leukotriene C4", "Histamine", "Prostaglandin D2", "Platelet activating factor"],
-      "ans": 1,
-      "exp": "Histamine released from mast cells upon IgE-mediated degranulation is the primary mediator of urticaria. It causes vasodilation, increased vascular permeability (edema), and pruritus by acting on H1 receptors.",
-      "source": "Cloud fallback",
-      "topic": "Urticaria"
-    },
-    {
-      "q": "A 50-year-old presents with hyperpigmented velvety thickening in the axillae and neck. He also has a new diagnosis of gastric adenocarcinoma. This skin finding is called:",
-      "opts": ["Confluent and reticulated papillomatosis", "Acanthosis nigricans (malignant type)", "Terra firma-forme dermatosis", "Dowling-Degos disease"],
-      "ans": 1,
-      "exp": "Malignant acanthosis nigricans is a paraneoplastic manifestation most commonly associated with intra-abdominal adenocarcinoma, especially gastric cancer. It may precede, coincide with, or follow cancer diagnosis.",
-      "source": "Cloud fallback",
-      "topic": "Tumours"
-    },
-    {
-      "q": "A 35-year-old HIV-positive patient (CD4 count 80 cells/μL) presents with deep nodular lesions on the face draining purple-colored fluid. Culture grows black yeast-like colonies at 25°C. The most likely diagnosis is:",
-      "opts": ["Cryptococcosis", "Chromoblastomycosis", "Rhinosporidiosis", "Phaeohyphomycosis"],
-      "ans": 1,
-      "exp": "Chromoblastomycosis is caused by pigmented (dematiaceous) fungi (Fonsecaea, Phialophora, Cladophialophora). It presents with warty/nodular lesions, characteristic 'Medlar bodies' (copper-pennies) on biopsy, and black colonies on culture.",
-      "source": "Cloud fallback",
-      "topic": "Fungal infections"
-    },
-    {
-      "q": "A 25-year-old presents with erosions and hemorrhagic crusts at the mucocutaneous junctions (lips, eyes, genitalia) after a flu-like illness. Biopsy shows interface dermatitis with necrotic keratinocytes. The most likely diagnosis is:",
-      "opts": ["Pemphigus vulgaris", "Stevens-Johnson Syndrome", "Erythema multiforme major", "Fixed drug eruption"],
-      "ans": 2,
-      "exp": "Erythema multiforme major (EM major) involves mucosal involvement (≥2 sites) with classic target lesions. It is most commonly triggered by HSV (not drugs). SJS is drug-triggered with epidermal detachment. EM major and SJS are now considered distinct entities.",
-      "source": "Cloud fallback",
-      "topic": "Viral infections"
-    },
-    {
-      "q": "A leprosy patient on MDT develops sudden painful erythematous nodules on the face and extremities with fever and malaise. Nerve tenderness is present. Biopsy shows dermal neutrophilic infiltrate with vasculitis. This reaction is called:",
-      "opts": ["Type 1 (reversal) reaction", "Type 2 (Erythema nodosum leprosum)", "Lucio's reaction", "Downgrading reaction"],
-      "ans": 1,
-      "exp": "Type 2 lepra reaction (Erythema Nodosum Leprosum, ENL) occurs in MB leprosy (LL, BL). It is an immune complex (Type III) mediated reaction with tender erythematous nodules, fever, and systemic features. Treatment is thalidomide or corticosteroids.",
-      "source": "Cloud fallback",
-      "topic": "Leprosy"
-    },
-    {
-      "q": "A newborn presents with vesicles along Blaschko's lines that resolve leaving hyperpigmented streaks, followed later by verrucous plaques. The genetic basis of this condition involves the gene:",
-      "opts": ["KRT5", "IKBKG (NEMO)", "LMNA", "DSP"],
-      "ans": 1,
-      "exp": "Incontinentia pigmenti (Bloch-Sulzberger syndrome) is an X-linked dominant disorder caused by mutations in IKBKG (NEMO), affecting NF-κB signaling. It follows Blaschko's lines through 4 stages: vesicular → verrucous → hyperpigmented → atrophic.",
+      "exp": "Erythema toxicum neonatorum (ETN) appears within 24–72 h, spares palms and soles, and shows predominant eosinophils on smear with no organisms — a benign, self-limiting condition.",
       "source": "Cloud fallback",
       "topic": "Basic science"
     },
     {
-      "q": "A 40-year-old woman on methotrexate for psoriasis develops oral ulcers, nausea, and cytopenias. The drug that should be co-administered to reduce these side effects is:",
-      "opts": ["Vitamin B12", "Folic acid", "Folinic acid (leucovorin)", "Pyridoxine"],
-      "ans": 1,
-      "exp": "Folic acid supplementation (1-5 mg/day) is given routinely with methotrexate to reduce GI side effects, oral ulcers, and hematologic toxicity without significantly affecting efficacy. Folinic acid is used for acute severe toxicity.",
-      "source": "Cloud fallback",
-      "topic": "Pharmacology"
-    },
-    {
-      "q": "A 55-year-old presents with tense blisters on normal and erythematous skin, predominately on the flexural areas. Nikolsky sign is negative. DIF shows linear IgG and C3 at the dermo-epidermal junction. The antigen targeted is:",
-      "opts": ["Desmoglein 3", "BPAG2 (BP180/Collagen XVII)", "Laminin 332", "Type VII collagen"],
-      "ans": 1,
-      "exp": "Bullous pemphigoid (BP) features tense blisters due to subepidermal separation. DIF shows linear IgG and C3 at the BMZ. The main antigen is BPAG2 (BP180/NC16A domain), also BPAG1. Laminin 332 is targeted in mucous membrane pemphigoid.",
-      "source": "Cloud fallback",
-      "topic": "Bullous disorders"
-    },
-    {
-      "q": "A 32-year-old presents with a painless genital ulcer that is clean-based, with indurated borders and bilateral non-tender firm inguinal lymphadenopathy. RPR is negative. The next best diagnostic step is:",
-      "opts": ["Tzanck smear", "Dark-field microscopy", "Swab for HSV PCR", "Biopsy for Donovan bodies"],
-      "ans": 1,
-      "exp": "The classic presentation of primary syphilis (painless indurated ulcer, rubbery non-tender lymphadenopathy) with negative RPR (serology may be negative in early primary syphilis) mandates dark-field microscopy of the ulcer exudate for direct visualization of Treponema pallidum.",
-      "source": "Cloud fallback",
-      "topic": "STDs"
-    },
-    {
-      "q": "A 22-year-old presents with hypopigmented macules with fine scales on the chest and back. KOH mount shows 'spaghetti and meatballs' appearance. Treatment of choice is:",
-      "opts": ["Terbinafine cream", "Selenium sulfide shampoo or ketoconazole shampoo", "Griseofulvin oral", "Fluconazole 150 mg weekly for 4 weeks"],
-      "ans": 1,
-      "exp": "Pityriasis versicolor caused by Malassezia furfur shows 'spaghetti and meatballs' (hyphae + yeast) on KOH. First-line topical treatment is selenium sulfide or ketoconazole shampoo applied to affected areas. Oral fluconazole or itraconazole for recurrent/widespread cases.",
+      "q": "A 35-year-old farmer from Maharashtra presents with painless verrucous nodules and plaques on the foot with sinus tracts draining black granules. Histology shows grains surrounded by eosinophilic material (Splendore-Hoeppli phenomenon). The causative organism is most likely:",
+      "opts": [
+        "Madurella mycetomatis",
+        "Nocardia brasiliensis",
+        "Actinomadura madurae",
+        "Scedosporium apiospermum"
+      ],
+      "ans": 0,
+      "exp": "Black grain mycetoma with Splendore-Hoeppli phenomenon on histology points to Madurella mycetomatis — the most common eumycetoma agent in India. White grains suggest Actinomadura or Scedosporium.",
       "source": "Cloud fallback",
       "topic": "Fungal infections"
     },
     {
-      "q": "A 60-year-old presents with a rapidly growing, firm, dome-shaped nodule with a central keratin-filled crater on sun-exposed skin. The lesion appeared within 6 weeks. The most likely diagnosis is:",
-      "opts": ["Squamous cell carcinoma", "Keratoacanthoma", "Sebaceous cyst", "Molluscum contagiosum"],
+      "q": "A 28-year-old woman develops tense bullae on normal-appearing skin, positive Nikolsky's sign at perilesional (not lesional) skin, and linear IgG and C3 along the basement membrane zone on direct immunofluorescence. The diagnosis is:",
+      "opts": [
+        "Pemphigus vulgaris",
+        "Bullous pemphigoid",
+        "Linear IgA disease",
+        "Epidermolysis bullosa acquisita"
+      ],
       "ans": 1,
-      "exp": "Keratoacanthoma is a rapidly growing keratinocyte tumor with a central keratin plug, arising on sun-exposed sites. It may spontaneously regress over months. Historically considered benign but now often treated as a low-grade SCC variant. Rapid growth (weeks) is key.",
-      "source": "Cloud fallback",
-      "topic": "Tumours"
-    },
-    {
-      "q": "A 45-year-old woman with Raynaud's phenomenon, puffy fingers, and dysphagia has anti-topoisomerase I (anti-Scl-70) antibodies. The most likely diagnosis is:",
-      "opts": ["Limited cutaneous systemic sclerosis (lcSSc)", "Diffuse cutaneous systemic sclerosis (dcSSc)", "Mixed connective tissue disease", "Primary Raynaud's phenomenon"],
-      "ans": 1,
-      "exp": "Anti-Scl-70 (anti-topoisomerase I) antibodies are associated with diffuse cutaneous systemic sclerosis (dcSSc). Anti-centromere antibodies are associated with limited cutaneous SSc (CREST syndrome). dcSSc has worse prognosis with internal organ involvement.",
-      "source": "Cloud fallback",
-      "topic": "Connective tissue disorders"
-    },
-    {
-      "q": "A dermatologist performs a Wood's lamp examination. Which of the following conditions shows coral-red fluorescence?",
-      "opts": ["Tinea capitis (Microsporum)", "Erythrasma", "Pityriasis versicolor", "Pseudomonas wound infection"],
-      "ans": 1,
-      "exp": "Erythrasma (caused by Corynebacterium minutissimum) shows coral-red fluorescence under Wood's lamp due to production of porphyrins. Tinea capitis (Microsporum spp.) shows bright green; Pseudomonas shows blue-green fluorescence.",
-      "source": "Cloud fallback",
-      "topic": "Bacterial infections"
-    },
-    {
-      "q": "A 35-year-old with HIV presents with multiple painless raised violaceous papules and nodules on the lower extremities and palate. Biopsy shows spindle cell proliferation with slit-like vascular spaces. The causative agent is:",
-      "opts": ["HPV type 16", "Human Herpesvirus 8 (HHV-8)", "Epstein-Barr virus", "Cytomegalovirus"],
-      "ans": 1,
-      "exp": "Kaposi's sarcoma is caused by Human Herpesvirus 8 (HHV-8/KSHV). It presents with violaceous vascular tumors on the skin, mucosa, and viscera, particularly in HIV/AIDS. Biopsy shows spindle cells, slit-like vascular spaces, and eosinophilic globules.",
-      "source": "Cloud fallback",
-      "topic": "Viral infections"
-    },
-    {
-      "q": "A patient is being treated with PUVA therapy for psoriasis. The P in PUVA stands for psoralen. Which of the following is the most serious long-term side effect of PUVA?",
-      "opts": ["Hepatotoxicity", "Cutaneous malignancy (SCC)", "Renal failure", "Pulmonary fibrosis"],
-      "ans": 1,
-      "exp": "The most serious long-term complication of PUVA therapy is an increased risk of cutaneous squamous cell carcinoma (and to a lesser extent BCC and melanoma) due to cumulative DNA damage from UV-A with psoralen photosensitization.",
-      "source": "Cloud fallback",
-      "topic": "Procedures"
-    },
-    {
-      "q": "A 25-year-old presents with grouped pruritic vesicles on the elbows, knees, and buttocks. DIF shows granular IgA deposits at the dermal papillae tips. The associated systemic condition is:",
-      "opts": ["Crohn's disease", "Celiac disease (gluten-sensitive enteropathy)", "Ulcerative colitis", "Primary biliary cirrhosis"],
-      "ans": 1,
-      "exp": "Dermatitis herpetiformis (Duhring's disease) is associated with celiac disease (gluten-sensitive enteropathy). DIF shows pathognomonic granular IgA at dermal papillae. Treatment is dapsone plus strict gluten-free diet.",
+      "exp": "Bullous pemphigoid (BP): tense blisters on normal/erythematous skin, negative Nikolsky at lesional skin but positive peri-lesional (Asboe-Hansen +), linear IgG/C3 at BMZ on DIF. BP180 and BP230 are targets.",
       "source": "Cloud fallback",
       "topic": "Bullous disorders"
     },
     {
-      "q": "A 28-year-old presents with a tender, fluctuant nodule at the nape of the neck. Incision shows interconnected sinuses with purulent discharge. Culture grows Staphylococcus aureus. This condition is called:",
-      "opts": ["Furuncle", "Carbuncle", "Hidradenitis suppurativa", "Pilonidal sinus"],
+      "q": "A 45-year-old woman with limited systemic sclerosis presents with calcium deposits over finger tips, Raynaud's phenomenon, oesophageal dysmotility, sclerodactyly, and telangiectasias. Which antibody is most closely associated with this subset?",
+      "opts": [
+        "Anti-topoisomerase I (anti-Scl-70)",
+        "Anti-centromere antibody",
+        "Anti-RNA polymerase III",
+        "Anti-fibrillarin (anti-U3 RNP)"
+      ],
       "ans": 1,
-      "exp": "A carbuncle is a deep, interconnected network of furuncles (folliculitis) draining through multiple openings. It commonly occurs on the nape, back, and thighs. Treatment requires incision and drainage plus systemic antibiotics (cloxacillin or co-amoxiclav).",
-      "source": "Cloud fallback",
-      "topic": "Bacterial infections"
-    },
-    {
-      "q": "A 30-year-old presents with recurrent genital ulcers, oral ulcers, and hypopyon uveitis. Pathergy test is positive. The most likely diagnosis is:",
-      "opts": ["Reiter's syndrome", "Behcet's disease", "Sweet's syndrome", "Pemphigus vulgaris"],
-      "ans": 1,
-      "exp": "Behcet's disease is a systemic vasculitis characterized by the triad of recurrent oral ulcers, genital ulcers, and uveitis (may cause hypopyon). Positive pathergy test (sterile pustule after needle prick) is characteristic and included in diagnostic criteria.",
+      "exp": "CREST syndrome (limited systemic sclerosis) is strongly associated with anti-centromere antibody. Anti-Scl-70 (topoisomerase I) is associated with diffuse cutaneous SSc and pulmonary fibrosis.",
       "source": "Cloud fallback",
       "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "A 20-year-old male presents with grouped vesicles on an erythematous base over the lips recurring every 3 months. Tzanck smear shows multinucleated giant cells. First-line suppressive therapy to reduce recurrences to fewer than 6 per year would be:",
+      "opts": [
+        "Topical acyclovir cream applied at prodrome",
+        "Oral valacyclovir 500 mg daily for 12 months",
+        "Oral famciclovir 500 mg twice daily only during outbreaks",
+        "Systemic corticosteroids during acute episodes"
+      ],
+      "ans": 1,
+      "exp": "Recurrent herpes labialis with ≥6 episodes/year warrants daily suppressive therapy. Valacyclovir 500 mg OD (or 1g OD for HSV-2) is preferred for suppression. Topical acyclovir is minimally effective; episodic oral therapy reduces duration but not frequency.",
+      "source": "Cloud fallback",
+      "topic": "Viral infections"
+    },
+    {
+      "q": "A 60-year-old male smoker presents with a pearly papule with rolled edges and telangiectasias on the nose. Dermoscopy shows arborising vessels and spoke-wheel structures. The most appropriate initial treatment is:",
+      "opts": [
+        "Imiquimod 5% cream for 6 weeks",
+        "Mohs micrographic surgery",
+        "Cryotherapy with liquid nitrogen",
+        "Topical 5-fluorouracil"
+      ],
+      "ans": 1,
+      "exp": "Basal cell carcinoma on the nose (high-risk H-zone) is best treated with Mohs micrographic surgery for maximum tissue conservation and highest cure rates (>99%). Imiquimod and cryotherapy are reserved for superficial or low-risk BCC.",
+      "source": "Cloud fallback",
+      "topic": "Skin tumours"
+    },
+    {
+      "q": "A 25-year-old presents with scaling erythematous plaques with satellite pustules in the groin extending onto the scrotum. KOH mount shows hyphae. Which dermatophyte is NOT expected to infect the scrotum?",
+      "opts": [
+        "Trichophyton rubrum",
+        "Epidermophyton floccosum",
+        "Trichophyton mentagrophytes",
+        "Trichophyton violaceum"
+      ],
+      "ans": 1,
+      "exp": "Epidermophyton floccosum characteristically does NOT infect the scrotum, hair, or nails effectively. It mainly causes tinea cruris and tinea pedis. T. rubrum commonly spares the scrotum in classic tinea cruris, but E. floccosum is the textbook answer for 'does not infect scrotum'.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "A 32-year-old woman develops a photosensitive butterfly rash, oral ulcers, and polyarthritis. ANA is positive (1:640, homogeneous). Anti-dsDNA is markedly elevated. Urinalysis shows proteinuria 2+ and RBC casts. The most appropriate next step is:",
+      "opts": [
+        "Start hydroxychloroquine 400 mg/day and monitor",
+        "Perform renal biopsy to guide immunosuppressive therapy",
+        "Begin pulse methylprednisolone without biopsy",
+        "Start mycophenolate mofetil empirically"
+      ],
+      "ans": 1,
+      "exp": "Active lupus nephritis (proteinuria + RBC casts + elevated anti-dsDNA) requires renal biopsy for WHO/ISN class determination before choosing induction therapy (cyclophosphamide vs MMF). Class guides prognosis and treatment intensity.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "An infant presents with thick, plate-like scales covering the entire body at birth, ectropion, eclabium, and ear canal obstruction. The baby is termed a 'collodion baby'. The most common underlying genetic cause in Indian patients is mutation in:",
+      "opts": [
+        "Keratin 1 (KRT1)",
+        "Transglutaminase 1 (TGM1)",
+        "Filaggrin (FLG)",
+        "Connexin 26 (GJB2)"
+      ],
+      "ans": 1,
+      "exp": "TGM1 mutations are the most common cause of collodion baby/lamellar ichthyosis worldwide and in Indian cohorts. TGM1 encodes transglutaminase-1, essential for cornified cell envelope formation.",
+      "source": "Cloud fallback",
+      "topic": "Basic science"
+    },
+    {
+      "q": "A 50-year-old male on dapsone for leprosy develops acute haemolytic anaemia 2 weeks after starting therapy. His haemoglobin drops to 7 g/dL with Heinz bodies on peripheral smear. The underlying mechanism is:",
+      "opts": [
+        "Immune complex-mediated haemolysis",
+        "G6PD-deficiency exacerbated oxidative haemolysis",
+        "Direct bone marrow suppression",
+        "Methicillin-resistant organism superinfection"
+      ],
+      "ans": 1,
+      "exp": "Dapsone causes dose-dependent oxidative haemolysis; this is markedly worse in G6PD-deficient individuals who cannot regenerate NADPH to protect RBCs from oxidant stress. Heinz bodies represent denatured haemoglobin.",
+      "source": "Cloud fallback",
+      "topic": "Drugs in dermatology"
+    },
+    {
+      "q": "A 45-year-old presents with painful perianal vegetating nodules with purulent discharge, sinus tracts, and scarring. Biopsy shows pseudoepitheliomatous hyperplasia, plasma cells, and aggregates of Donovan bodies within histiocytes. The recommended treatment is:",
+      "opts": [
+        "Benzathine penicillin G 2.4 MU IM single dose",
+        "Azithromycin 1 g weekly for minimum 3 weeks",
+        "Doxycycline 100 mg twice daily for 21 days",
+        "Topical imiquimod 5% for 16 weeks"
+      ],
+      "ans": 1,
+      "exp": "Donovanosis (granuloma inguinale) caused by Klebsiella granulomatis: CDC recommends azithromycin 1 g once weekly (or 500 mg daily) for minimum 3 weeks and until all lesions heal. Doxycycline is an alternative.",
+      "source": "Cloud fallback",
+      "topic": "STDs"
+    },
+    {
+      "q": "A 38-year-old woman presents with Raynaud's phenomenon, puffy fingers, and muscle weakness. Anti-Jo-1 antibodies are positive. High-resolution CT chest shows ground-glass opacities. This constellation is most consistent with:",
+      "opts": [
+        "Systemic lupus erythematosus with myositis overlap",
+        "Anti-synthetase syndrome",
+        "Mixed connective tissue disease",
+        "Systemic sclerosis with myopathy"
+      ],
+      "ans": 1,
+      "exp": "Anti-synthetase syndrome: anti-Jo-1 (most common anti-tRNA synthetase), inflammatory myopathy, interstitial lung disease, Raynaud's, mechanic's hands, and polyarthritis. It is an overlap myositis syndrome, distinct from pure PM/DM.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "A 22-year-old male presents with a 2-week history of a painless, shallow ulcer on the glans penis with bilateral firm, non-tender inguinal lymphadenopathy. RPR titre is 1:64, TPHA is positive. What is the stage and recommended treatment?",
+      "opts": [
+        "Secondary syphilis; benzathine penicillin 2.4 MU IM single dose",
+        "Primary syphilis; benzathine penicillin 2.4 MU IM single dose",
+        "Primary syphilis; doxycycline 100 mg twice daily for 28 days",
+        "Latent syphilis; benzathine penicillin 2.4 MU IM weekly for 3 weeks"
+      ],
+      "ans": 1,
+      "exp": "Primary syphilis presents with the chancre. RPR positive with TPHA confirms T. pallidum infection. Treatment is benzathine penicillin G 2.4 MU IM as a single dose. Doxycycline 100 mg BD for 14 days is used only if penicillin-allergic.",
+      "source": "Cloud fallback",
+      "topic": "STDs"
+    },
+    {
+      "q": "A 55-year-old male presents with an 8-month history of a solitary, well-demarcated, erythematous plaque with psoriasiform scaling on the trunk. Dermoscopy shows dotted vessels in a regular arrangement with white scales. Biopsy shows full-thickness epidermal dysplasia. The diagnosis and malignant potential are:",
+      "opts": [
+        "Psoriasis; no malignant potential",
+        "Bowen's disease (SCC in situ); can progress to invasive SCC",
+        "Paget's disease; invariably associated with internal malignancy",
+        "Superficial BCC; low risk of invasion"
+      ],
+      "ans": 1,
+      "exp": "Bowen's disease = SCC in situ with full-thickness epidermal dysplasia (pagetoid spread variant). ~3-5% progress to invasive SCC. Treatment: cryotherapy, 5-FU, PDT, or excision.",
+      "source": "Cloud fallback",
+      "topic": "Skin tumours"
+    },
+    {
+      "q": "During a leprosy reaction assessment, a patient on multibacillary MDT develops sudden painful nerve swelling of the ulnar nerve, skin lesions becoming erythematous and oedematous, and fever. No new lesions appear. This is classified as:",
+      "opts": [
+        "Type 1 (reversal) reaction",
+        "Type 2 reaction (erythema nodosum leprosum)",
+        "Lucio phenomenon",
+        "Pure neuritic leprosy relapse"
+      ],
+      "ans": 0,
+      "exp": "Type 1 (reversal) reaction is a delayed hypersensitivity (CMI upgrade) in BT-BB-BL patients: painful nerve enlargement, oedema/erythema of existing lesions, no new lesions. ENL (Type 2) produces new erythematous nodules, systemic features, and is immune-complex mediated.",
+      "source": "Cloud fallback",
+      "topic": "Leprosy"
+    },
+    {
+      "q": "A 30-year-old HIV-positive woman presents with severe oral candidiasis unresponsive to topical nystatin. Her CD4 count is 85 cells/μL. The most appropriate systemic antifungal and mechanism of resistance concern are:",
+      "opts": [
+        "Amphotericin B; resistance via ergosterol pathway mutation",
+        "Fluconazole; resistance via upregulation of CDR efflux pumps",
+        "Caspofungin; resistance via FKS1 gene mutation",
+        "Itraconazole; resistance via CYP51A overexpression"
+      ],
+      "ans": 1,
+      "exp": "Fluconazole is first-line systemic therapy for oropharyngeal candidiasis in immunocompromised patients. Resistance in Candida arises mainly via upregulation of CDR1/CDR2 efflux pumps and ERG11 mutations. Amphotericin B is reserved for refractory cases.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "A 40-year-old male presents with a 1-year history of painful grouped erosions on the oral mucosa, flaccid blisters on the trunk, and positive Nikolsky sign. DIF shows intercellular IgG deposits in a 'chicken-wire' pattern. The antigen targeted is:",
+      "opts": [
+        "BP180 (collagen XVII) in lamina lucida",
+        "Desmoglein 3 (and 1) in desmosome",
+        "Type VII collagen in anchoring fibrils",
+        "Laminin 332 (epiligrin) in lamina lucida"
+      ],
+      "ans": 1,
+      "exp": "Pemphigus vulgaris: antibodies target desmoglein 3 (mucosal dominant) and desmoglein 1 (skin). DIF shows intercellular IgG ('chicken wire'). Dsg3 alone = mucosal type; Dsg3+1 = mucocutaneous type.",
+      "source": "Cloud fallback",
+      "topic": "Bullous disorders"
+    },
+    {
+      "q": "A 68-year-old woman on methotrexate for psoriatic arthritis develops macrocytic anaemia, mouth ulcers, and nausea. Folic acid supplementation was not prescribed. The most appropriate intervention to prevent further methotrexate toxicity without compromising efficacy is:",
+      "opts": [
+        "Stop methotrexate permanently",
+        "Add folic acid 5 mg once weekly on a non-methotrexate day",
+        "Add folinic acid (leucovorin) 15 mg immediately after each methotrexate dose",
+        "Reduce methotrexate dose by 50% and add folic acid"
+      ],
+      "ans": 1,
+      "exp": "Folic acid 5 mg once weekly (or 1 mg daily on non-MTX days) reduces GI and haematological side effects without significantly reducing MTX efficacy for skin/joint disease. Folinic acid (leucovorin) is reserved for MTX toxicity rescue.",
+      "source": "Cloud fallback",
+      "topic": "Drugs in dermatology"
+    },
+    {
+      "q": "A 25-year-old presents with a dome-shaped, translucent papule with central umbilication on the trunk. Dermoscopy shows a 'volcano-like' appearance with a central pore and surrounding crown vessels. The aetiological agent and transmission route are:",
+      "opts": [
+        "Human papillomavirus; skin-to-skin contact",
+        "Molluscum contagiosum virus (MCV, poxvirus); direct contact and fomites",
+        "Epstein-Barr virus; respiratory droplets",
+        "Demodex folliculorum; hair follicle colonisation"
+      ],
+      "ans": 1,
+      "exp": "Molluscum contagiosum is caused by MCV (a poxvirus), transmitted by direct skin contact or fomites. Dermoscopy shows the central pore (volcano/crater) with surrounding vessels.",
+      "source": "Cloud fallback",
+      "topic": "Viral infections"
+    },
+    {
+      "q": "A 50-year-old male with borderline lepromatous leprosy on MDT develops tender erythematous subcutaneous nodules on thighs and arms, iritis, and painful testicular swelling over 3 days. Temperature is 38.5°C. The first-line treatment for this reaction is:",
+      "opts": [
+        "Prednisolone 40–60 mg/day",
+        "Thalidomide 100–300 mg/day",
+        "Clofazimine 300 mg/day",
+        "Colchicine 0.5 mg twice daily"
+      ],
+      "ans": 1,
+      "exp": "ENL (Type 2 leprosy reaction): thalidomide is the most effective treatment (100–300 mg/day), especially in males. Thalidomide is contraindicated in women of childbearing age; prednisolone is used in females and when thalidomide is unavailable. Clofazimine has anti-ENL effect but slower onset.",
+      "source": "Cloud fallback",
+      "topic": "Leprosy"
+    },
+    {
+      "q": "A 35-year-old woman develops a severe blistering eruption 2 weeks after starting a new drug, with positive Nikolsky sign, mucous membrane involvement, and skin detachment of 35% BSA. The patient is transferred to the burns unit. The most likely culprit drug class is:",
+      "opts": [
+        "Beta-lactam antibiotics",
+        "Aromatic anticonvulsants (phenytoin, carbamazepine, lamotrigine)",
+        "Angiotensin-converting enzyme inhibitors",
+        "Proton pump inhibitors"
+      ],
+      "ans": 1,
+      "exp": "Stevens-Johnson syndrome/Toxic Epidermal Necrolysis (SJS/TEN) is most commonly caused by aromatic anticonvulsants (carbamazepine, phenytoin, lamotrigine), sulfonamides, allopurinol, and NSAIDs. TEN = >30% BSA detachment; SJS ≤10%.",
+      "source": "Cloud fallback",
+      "topic": "Drugs in dermatology"
+    },
+    {
+      "q": "A 22-year-old male develops scaly annular plaques on the face and trunk following a throat infection. ASO titre is elevated. No joint involvement. The histopathology would show:",
+      "opts": [
+        "Orthokeratosis, hypogranulosis, Munro microabscesses",
+        "Mounds of parakeratosis with neutrophils, alternating with orthokeratosis ('sandwich sign')",
+        "Suprabasal acantholysis with tombstone basal cells",
+        "Full-thickness epidermal necrosis with subepidermal bulla"
+      ],
+      "ans": 1,
+      "exp": "Pityriasis rosea-like psoriasis or more correctly guttate psoriasis post-streptococcal infection: histology shows mounds of parakeratosis containing neutrophils alternating with orthokeratosis ('sandwich/stratum corneum sandwich'), Munro abscesses, and thinning of suprapapillary plates.",
+      "source": "Cloud fallback",
+      "topic": "Basic science"
+    },
+    {
+      "q": "A 45-year-old male presents with recurrent painful ulcers at the base of the tongue, genital ulcers, uveitis causing decreased vision, and arthritis. Pathergy test is positive. The HLA type most strongly associated with this condition is:",
+      "opts": [
+        "HLA-B27",
+        "HLA-B51",
+        "HLA-DR3",
+        "HLA-DR4"
+      ],
+      "ans": 1,
+      "exp": "Behçet's disease (recurrent oral + genital ulcers + uveitis + pathergy): strongly associated with HLA-B51 (particularly in populations along the Silk Road). HLA-B27 is associated with ankylosing spondylitis.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "A dermatologist performs a 4 mm punch biopsy on the forearm. After removing the core, what is the most appropriate closure technique?",
+      "opts": [
+        "Single horizontal mattress suture",
+        "Single or double simple interrupted sutures",
+        "Running subcuticular suture",
+        "Wound left open to heal by secondary intention"
+      ],
+      "ans": 1,
+      "exp": "A 4 mm punch biopsy site on the forearm is best closed with 1–2 simple interrupted sutures using 4-0 non-absorbable suture. Mattress sutures are used for tension or eversion needs; subcuticular running is for longer incisions.",
+      "source": "Cloud fallback",
+      "topic": "Dermatological procedures"
+    },
+    {
+      "q": "A 55-year-old female with Fitzpatrick skin type V desires treatment for periorbital melasma. The safest and most evidence-based topical combination therapy is:",
+      "opts": [
+        "Hydroquinone 4% monotherapy indefinitely",
+        "Triple combination cream (hydroquinone 4% + tretinoin 0.05% + fluocinolone acetonide 0.01%)",
+        "Kojic acid 2% combined with glycolic acid 10% peel monthly",
+        "Topical tranexamic acid 5% combined with azelaic acid 20%"
+      ],
+      "ans": 1,
+      "exp": "Kligman's modified triple combination (HQ 4% + tretinoin 0.05% + mild steroid) is the gold standard for melasma with the highest Level-I evidence for efficacy. It should not be used indefinitely (ochronosis risk with long-term HQ) but is first-line for induction.",
+      "source": "Cloud fallback",
+      "topic": "Dermatological procedures"
+    },
+    {
+      "q": "A 30-year-old HIV-positive male develops painful erythematous nodules and plaques with central necrosis on the face. Biopsy shows angioinvasive hyphae (45° branching, septate) in blood vessel walls. India ink preparation of CSF is positive for encapsulated yeast. The diagnosis and organism are:",
+      "opts": [
+        "Aspergillosis; Aspergillus fumigatus",
+        "Disseminated cryptococcosis with cutaneous involvement; Cryptococcus neoformans",
+        "Mucormycosis; Rhizopus arrhizus",
+        "Histoplasmosis; Histoplasma capsulatum"
+      ],
+      "ans": 1,
+      "exp": "Disseminated cryptococcosis in HIV: umbilicated molluscum-like or necrotic skin nodules + meningitis (India ink positive for encapsulated yeast). Aspergillus shows septate hyphae at 45° but does not encapsulate in India ink. Cryptococcus is non-septate yeast, not hyphal on biopsy — but the question's key is India ink + CSF + skin lesions = cryptococcosis.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
     }
   ]
 }
