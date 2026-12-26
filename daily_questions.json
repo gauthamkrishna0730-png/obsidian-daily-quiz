@@ -1,413 +1,408 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T01:01:28",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T01:01:31",
   "count": 30,
   "topics_covered": [
-    "Bacterial infections",
     "Basic science",
     "Bullous disorders",
     "Connective tissue disorders",
     "Drugs",
     "Fungal infections",
-    "Genodermatoses",
     "Leprosy",
-    "Papulosquamous disorders",
-    "Parasitic infestations",
-    "Pigmentary disorders",
-    "Procedures",
     "STDs",
-    "Tumours"
+    "Tumours",
+    "Viral infections"
   ],
   "questions": [
     {
-      "q": "A 25-year-old man has painless indurated genital ulcer with non-tender inguinal lymphadenopathy. Best test to confirm in the first week before serology turns positive?",
+      "q": "A 25-year-old man presents with a painless indurated genital ulcer with non-tender inguinal lymphadenopathy. Which investigation gives immediate diagnosis in the primary stage?",
       "opts": [
-        "VDRL",
         "Dark-field microscopy",
-        "TPHA",
-        "Tzanck smear"
+        "VDRL titre",
+        "Tzanck smear",
+        "Gram stain of ulcer"
       ],
-      "ans": 1,
-      "exp": "Primary syphilis: serology may be negative early; dark-field microscopy of chancre exudate shows motile spirochetes.",
+      "ans": 0,
+      "exp": "Treponema pallidum is seen as motile spirochetes on dark-field microscopy; serology may be negative in early primary syphilis.",
       "source": "Cloud fallback",
       "topic": "STDs"
     },
     {
-      "q": "A patient with leprosy develops painful nodules, fever and neuritis while on MDT, with a history of lepromatous disease. Histology shows neutrophilic infiltrate and immune complex deposition. Diagnosis?",
+      "q": "Drug of choice for neurosyphilis is:",
       "opts": [
-        "Type 1 reaction",
-        "Type 2 reaction (ENL)",
-        "Lucio phenomenon",
-        "Relapse"
+        "Benzathine penicillin 2.4 MU IM single dose",
+        "Aqueous crystalline penicillin G IV 18-24 MU/day for 10-14 days",
+        "Oral doxycycline 100 mg for 28 days",
+        "Azithromycin 2 g single dose"
       ],
       "ans": 1,
-      "exp": "ENL is a type III hypersensitivity (immune complex) reaction in LL/BL; treated with thalidomide, steroids, clofazimine.",
+      "exp": "Neurosyphilis requires IV aqueous penicillin G as benzathine penicillin does not reach adequate CSF levels.",
+      "source": "Cloud fallback",
+      "topic": "STDs"
+    },
+    {
+      "q": "A patient with painful genital ulcers with ragged undermined edges and suppurative unilateral bubo. The causative organism is:",
+      "opts": [
+        "Haemophilus ducreyi",
+        "Chlamydia trachomatis L1-L3",
+        "Klebsiella granulomatis",
+        "HSV-2"
+      ],
+      "ans": 0,
+      "exp": "Chancroid: H. ducreyi; painful soft ulcer with ragged undermined edges and 'school of fish' arrangement on smear.",
+      "source": "Cloud fallback",
+      "topic": "STDs"
+    },
+    {
+      "q": "Which of the following is the drug of choice for lymphogranuloma venereum?",
+      "opts": [
+        "Doxycycline 100 mg BD for 21 days",
+        "Ceftriaxone single dose",
+        "Metronidazole 2 g single dose",
+        "Acyclovir 400 mg TDS"
+      ],
+      "ans": 0,
+      "exp": "LGV (C. trachomatis L1-L3) is treated with doxycycline for 21 days; azithromycin is an alternative.",
+      "source": "Cloud fallback",
+      "topic": "STDs"
+    },
+    {
+      "q": "A farmer presents with a hypoaesthetic hypopigmented patch with a thickened greater auricular nerve. Slit-skin smear is negative. Biopsy shows epithelioid granulomas with perineural infiltrate. Diagnosis is:",
+      "opts": [
+        "Tuberculoid leprosy",
+        "Lepromatous leprosy",
+        "Pityriasis alba",
+        "Indeterminate leprosy"
+      ],
+      "ans": 0,
+      "exp": "Tuberculoid leprosy shows well-formed epithelioid granulomas, nerve involvement, and paucibacillary smear negativity.",
       "source": "Cloud fallback",
       "topic": "Leprosy"
     },
     {
-      "q": "A woman has malar rash, photosensitivity and oral ulcers. Which antibody is most specific for SLE?",
+      "q": "WHO multibacillary leprosy regimen consists of:",
       "opts": [
-        "ANA",
-        "Anti-dsDNA / anti-Sm",
-        "Anti-histone",
-        "Anti-Ro"
+        "Rifampicin, clofazimine and dapsone for 12 months",
+        "Rifampicin and dapsone for 6 months",
+        "Rifampicin single dose",
+        "Rifampicin and clofazimine for 24 months"
       ],
-      "ans": 1,
-      "exp": "Anti-dsDNA and anti-Sm are highly specific for SLE; ANA is sensitive but nonspecific; anti-histone suggests drug-induced lupus.",
+      "ans": 0,
+      "exp": "MB-MDT: rifampicin 600 mg monthly, clofazimine 300 mg monthly + 50 mg daily, dapsone 100 mg daily for 12 months.",
       "source": "Cloud fallback",
-      "topic": "Connective tissue disorders"
+      "topic": "Leprosy"
     },
     {
-      "q": "A 60-year-old has tense bullae on flexures and urticarial plaques; DIF shows linear IgG and C3 at the BMZ. Target antigen(s)?",
+      "q": "Which reaction in leprosy is a type III hypersensitivity reaction characterized by tender erythematous nodules, fever and neuritis?",
       "opts": [
-        "Desmoglein 3",
-        "BP180 and BP230",
-        "Type VII collagen",
-        "Desmoglein 1"
+        "Erythema nodosum leprosum",
+        "Reversal reaction",
+        "Lucio phenomenon",
+        "Downgrading reaction"
       ],
-      "ans": 1,
-      "exp": "Bullous pemphigoid targets BP180 (BPAG2, NC16A) and BP230 (BPAG1).",
+      "ans": 0,
+      "exp": "ENL (type 2 reaction) is immune-complex mediated; treated with thalidomide, steroids, or clofazimine.",
       "source": "Cloud fallback",
-      "topic": "Bullous disorders"
+      "topic": "Leprosy"
     },
     {
-      "q": "Flaccid bullae with positive Nikolsky sign, suprabasal acantholysis, and 'fishnet' intercellular IgG deposition on DIF. Most likely diagnosis?",
+      "q": "A 30-year-old presents with scaly annular plaques in the groin with central clearing and an active edge. KOH shows septate hyphae. Most common causative organism in India is:",
       "opts": [
-        "Bullous pemphigoid",
+        "Trichophyton rubrum",
+        "Microsporum canis",
+        "Epidermophyton floccosum",
+        "Candida albicans"
+      ],
+      "ans": 0,
+      "exp": "T. rubrum is the commonest dermatophyte; recently T. mentagrophytes/indotineae are emerging with recalcitrant disease in India.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "Which antifungal is preferred for treatment of tinea capitis in children caused by Microsporum canis?",
+      "opts": [
+        "Griseofulvin",
+        "Fluconazole topical",
+        "Nystatin",
+        "Amphotericin B"
+      ],
+      "ans": 0,
+      "exp": "Griseofulvin is the traditional treatment for Microsporum tinea capitis; terbinafine is better for Trichophyton.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "Wood's lamp examination of a scalp lesion shows green fluorescence. The likely organism is:",
+      "opts": [
+        "Microsporum canis",
+        "Trichophyton tonsurans",
+        "Trichophyton violaceum",
+        "Trichophyton verrucosum"
+      ],
+      "ans": 0,
+      "exp": "Microsporum canis/audouinii show bright green fluorescence; T. tonsurans and T. violaceum do not fluoresce; T. schoenleinii gives dull blue-green.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "A patient from a sub-Himalayan region develops a verrucous plaque on the foot with sclerotic bodies ('copper pennies') on histology. Diagnosis:",
+      "opts": [
+        "Chromoblastomycosis",
+        "Sporotrichosis",
+        "Mycetoma",
+        "Lobomycosis"
+      ],
+      "ans": 0,
+      "exp": "Chromoblastomycosis shows muriform/sclerotic bodies; treat with itraconazole ± surgery/cryotherapy.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "Which condition is caused by Malassezia and shows 'spaghetti and meatballs' appearance on KOH?",
+      "opts": [
+        "Pityriasis versicolor",
+        "Tinea corporis",
+        "Erythrasma",
+        "Pityriasis rosea"
+      ],
+      "ans": 0,
+      "exp": "Pityriasis versicolor shows short hyphae and yeast spores; Wood's lamp shows golden-yellow fluorescence.",
+      "source": "Cloud fallback",
+      "topic": "Fungal infections"
+    },
+    {
+      "q": "A child presents with grouped umbilicated pearly papules. Histology shows molluscum bodies. The virus belongs to:",
+      "opts": [
+        "Poxviridae",
+        "Herpesviridae",
+        "Papillomaviridae",
+        "Picornaviridae"
+      ],
+      "ans": 0,
+      "exp": "Molluscum contagiosum is caused by a poxvirus; Henderson-Paterson bodies are seen.",
+      "source": "Cloud fallback",
+      "topic": "Viral infections"
+    },
+    {
+      "q": "Tzanck smear shows multinucleated giant cells in all EXCEPT:",
+      "opts": [
+        "Molluscum contagiosum",
+        "Herpes zoster",
+        "Herpes simplex",
+        "Varicella"
+      ],
+      "ans": 0,
+      "exp": "Tzanck smear shows multinucleate giant cells in HSV, VZV; not in molluscum.",
+      "source": "Cloud fallback",
+      "topic": "Viral infections"
+    },
+    {
+      "q": "Anti-desmoglein 3 antibodies are characteristic of which condition?",
+      "opts": [
         "Pemphigus vulgaris",
+        "Bullous pemphigoid",
         "Dermatitis herpetiformis",
         "Linear IgA disease"
       ],
-      "ans": 1,
-      "exp": "Pemphigus vulgaris: anti-Dsg3 (± Dsg1), suprabasal split.",
+      "ans": 0,
+      "exp": "Pemphigus vulgaris: anti-Dsg3 (mucosal) ± Dsg1 (mucocutaneous); suprabasal acantholysis with 'tombstone' appearance.",
       "source": "Cloud fallback",
       "topic": "Bullous disorders"
     },
     {
-      "q": "A child has grouped itchy vesicles on extensor surfaces and associated celiac disease in an adult. DIF shows granular IgA in dermal papillae. Drug of choice?",
+      "q": "A 70-year-old presents with tense bullae on flexures and linear C3 and IgG deposition along the basement membrane. Target antigen(s):",
       "opts": [
-        "Prednisolone",
-        "Dapsone",
-        "Methotrexate",
-        "Rituximab"
-      ],
-      "ans": 1,
-      "exp": "Dermatitis herpetiformis responds dramatically to dapsone plus gluten-free diet. Check G6PD first.",
-      "source": "Cloud fallback",
-      "topic": "Bullous disorders"
-    },
-    {
-      "q": "A patient on dapsone develops cyanosis with low SpO2 but normal PaO2 and chocolate-brown blood. Treatment?",
-      "opts": [
-        "Hydroxocobalamin",
-        "Methylene blue",
-        "Oxygen only",
-        "Sodium nitrite"
-      ],
-      "ans": 1,
-      "exp": "Dapsone causes methemoglobinemia; methylene blue is the antidote (avoid in G6PD deficiency).",
-      "source": "Cloud fallback",
-      "topic": "Drugs"
-    },
-    {
-      "q": "Which antifungal is the drug of choice for tinea capitis caused by Microsporum canis in children?",
-      "opts": [
-        "Fluconazole",
-        "Griseofulvin",
-        "Ketoconazole",
-        "Amphotericin B"
-      ],
-      "ans": 1,
-      "exp": "Griseofulvin is traditional first line for Microsporum infection; terbinafine is preferred for Trichophyton.",
-      "source": "Cloud fallback",
-      "topic": "Fungal infections"
-    },
-    {
-      "q": "A farmer has a subcutaneous nodule on the foot with multiple draining sinuses and grains. Grains are black. Most likely cause?",
-      "opts": [
-        "Actinomadura madurae",
-        "Madurella mycetomatis",
-        "Nocardia brasiliensis",
-        "Streptomyces somaliensis"
-      ],
-      "ans": 1,
-      "exp": "Madurella mycetomatis causes black-grain eumycetoma; Actinomadura madurae gives white-yellow grains.",
-      "source": "Cloud fallback",
-      "topic": "Fungal infections"
-    },
-    {
-      "q": "Wood's lamp shows coral-red fluorescence in the groin and axillae of a diabetic patient. Causative organism?",
-      "opts": [
-        "Malassezia furfur",
-        "Corynebacterium minutissimum",
-        "Trichophyton rubrum",
-        "Pseudomonas aeruginosa"
-      ],
-      "ans": 1,
-      "exp": "Erythrasma is caused by Corynebacterium minutissimum (porphyrins); treat with erythromycin or topical clindamycin.",
-      "source": "Cloud fallback",
-      "topic": "Bacterial infections"
-    },
-    {
-      "q": "A 4-year-old has honey-crusted lesions around the nose. Which is the most common cause in India?",
-      "opts": [
-        "Streptococcus pyogenes alone",
-        "Staphylococcus aureus",
-        "Pseudomonas aeruginosa",
-        "Haemophilus influenzae"
-      ],
-      "ans": 1,
-      "exp": "Non-bullous impetigo is now mostly S. aureus (with or without streptococci).",
-      "source": "Cloud fallback",
-      "topic": "Bacterial infections"
-    },
-    {
-      "q": "Neonate with generalized erythema, perioral crusting and Nikolsky positivity; split is in the granular layer. Toxin target?",
-      "opts": [
-        "Desmoglein 3",
+        "BP180 and BP230",
         "Desmoglein 1",
-        "BP180",
-        "Plakoglobin"
-      ],
-      "ans": 1,
-      "exp": "Staphylococcal scalded skin syndrome: exfoliative toxins A/B cleave desmoglein 1.",
-      "source": "Cloud fallback",
-      "topic": "Bacterial infections"
-    },
-    {
-      "q": "A patient develops widespread blistering and mucosal erosions 2 weeks after starting allopurinol. Strongest HLA association?",
-      "opts": [
-        "HLA-B*15:02",
-        "HLA-B*58:01",
-        "HLA-B*57:01",
-        "HLA-A*31:01"
-      ],
-      "ans": 1,
-      "exp": "Allopurinol SJS/TEN is associated with HLA-B*58:01; carbamazepine with HLA-B*15:02 in Asians.",
-      "source": "Cloud fallback",
-      "topic": "Drugs"
-    },
-    {
-      "q": "Scalp: well-defined erythematous plaques with silvery scale and nail pitting. Which scoring tool assesses severity of this disease?",
-      "opts": [
-        "SCORAD",
-        "PASI",
-        "SALT",
-        "EASI"
-      ],
-      "ans": 1,
-      "exp": "PASI quantifies psoriasis severity; SCORAD/EASI for atopic dermatitis; SALT for alopecia areata.",
-      "source": "Cloud fallback",
-      "topic": "Papulosquamous disorders"
-    },
-    {
-      "q": "Which biologic targets the p40 subunit shared by IL-12 and IL-23?",
-      "opts": [
-        "Secukinumab",
-        "Ustekinumab",
-        "Guselkumab",
-        "Adalimumab"
-      ],
-      "ans": 1,
-      "exp": "Ustekinumab blocks p40; guselkumab targets p19 (IL-23); secukinumab targets IL-17A.",
-      "source": "Cloud fallback",
-      "topic": "Drugs"
-    },
-    {
-      "q": "A pregnant woman needs systemic therapy for severe psoriasis. Safest option?",
-      "opts": [
-        "Methotrexate",
-        "Certolizumab pegol",
-        "Acitretin",
-        "Apremilast"
-      ],
-      "ans": 1,
-      "exp": "Certolizumab lacks an Fc region, minimal placental transfer. Methotrexate and acitretin are teratogenic.",
-      "source": "Cloud fallback",
-      "topic": "Drugs"
-    },
-    {
-      "q": "Violaceous flat-topped papules with Wickham striae, and biopsy showing saw-tooth rete ridges and band-like lymphocytic infiltrate. Diagnosis?",
-      "opts": [
-        "Lichen simplex chronicus",
-        "Lichen planus",
-        "Psoriasis",
-        "Pityriasis rosea"
-      ],
-      "ans": 1,
-      "exp": "Lichen planus: hypergranulosis, saw-toothed acanthosis, civatte bodies, band-like infiltrate.",
-      "source": "Cloud fallback",
-      "topic": "Papulosquamous disorders"
-    },
-    {
-      "q": "Heliotrope rash and Gottron papules with proximal muscle weakness. Antibody associated with rapidly progressive interstitial lung disease in amyopathic form?",
-      "opts": [
-        "Anti-Mi-2",
-        "Anti-MDA5",
-        "Anti-TIF1-gamma",
-        "Anti-Jo-1"
-      ],
-      "ans": 1,
-      "exp": "Anti-MDA5 (CADM-140) is linked to clinically amyopathic dermatomyositis with rapidly progressive ILD.",
-      "source": "Cloud fallback",
-      "topic": "Connective tissue disorders"
-    },
-    {
-      "q": "Skin thickening of fingers, telangiectasia, calcinosis, Raynaud's, and anticentromere antibody. Diagnosis?",
-      "opts": [
-        "Diffuse systemic sclerosis",
-        "Limited cutaneous systemic sclerosis",
-        "Mixed connective tissue disease",
-        "Eosinophilic fasciitis"
-      ],
-      "ans": 1,
-      "exp": "Anticentromere antibody is typical of limited SSc (CREST); anti-Scl-70 of diffuse.",
-      "source": "Cloud fallback",
-      "topic": "Connective tissue disorders"
-    },
-    {
-      "q": "Pearly papule with telangiectasia on the nose of an elderly farmer. Most common histologic subtype?",
-      "opts": [
-        "Morpheaform",
-        "Nodular",
-        "Superficial",
-        "Pigmented"
-      ],
-      "ans": 1,
-      "exp": "Nodular BCC is the most common subtype; palisading of basaloid cells with retraction clefts.",
-      "source": "Cloud fallback",
-      "topic": "Tumours"
-    },
-    {
-      "q": "A keratotic crusted nodule on the lip of a smoker with rapid growth and central keratin plug. Likely diagnosis?",
-      "opts": [
-        "Keratoacanthoma/SCC",
-        "Actinic cheilitis",
-        "Basal cell carcinoma",
-        "Verruca vulgaris"
+        "Type VII collagen",
+        "Desmoglein 3"
       ],
       "ans": 0,
-      "exp": "Rapidly growing crateriform nodule with keratin plug suggests keratoacanthoma-type SCC; lip SCC has metastatic risk.",
+      "exp": "Bullous pemphigoid targets BP180 (collagen XVII) and BP230 hemidesmosomal antigens; subepidermal blister with eosinophils.",
+      "source": "Cloud fallback",
+      "topic": "Bullous disorders"
+    },
+    {
+      "q": "Granular IgA deposits at dermal papillary tips are characteristic of:",
+      "opts": [
+        "Dermatitis herpetiformis",
+        "Linear IgA bullous dermatosis",
+        "Epidermolysis bullosa acquisita",
+        "Bullous pemphigoid"
+      ],
+      "ans": 0,
+      "exp": "DH has granular IgA in papillary dermis; associated with gluten sensitivity; treated with dapsone and gluten-free diet.",
+      "source": "Cloud fallback",
+      "topic": "Bullous disorders"
+    },
+    {
+      "q": "A bullous disease shows linear IgG at the BMZ with a u-serrated pattern on direct immunofluorescence and localisation to the dermal side on salt-split skin. Diagnosis:",
+      "opts": [
+        "Epidermolysis bullosa acquisita",
+        "Bullous pemphigoid",
+        "Pemphigus foliaceus",
+        "Porphyria cutanea tarda"
+      ],
+      "ans": 0,
+      "exp": "EBA targets type VII collagen; u-serrated pattern and dermal-side binding on salt-split skin distinguish it from pemphigoid.",
+      "source": "Cloud fallback",
+      "topic": "Bullous disorders"
+    },
+    {
+      "q": "Antibodies against Ro/SSA are associated with:",
+      "opts": [
+        "Subacute cutaneous lupus erythematosus",
+        "Dermatomyositis (anti-Mi2 only)",
+        "Limited systemic sclerosis",
+        "Discoid lupus only"
+      ],
+      "ans": 0,
+      "exp": "SCLE (annular/papulosquamous lesions) is strongly associated with anti-Ro/SSA; neonatal lupus also.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "Anti-centromere antibodies are most characteristic of:",
+      "opts": [
+        "Limited cutaneous systemic sclerosis (CREST)",
+        "Diffuse systemic sclerosis",
+        "Dermatomyositis",
+        "SLE"
+      ],
+      "ans": 0,
+      "exp": "Anti-centromere = limited SSc; anti-Scl-70 (topoisomerase I) = diffuse SSc.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "A patient presents with heliotrope rash, Gottron's papules, and proximal muscle weakness. Antibody associated with rapidly progressive interstitial lung disease and amyopathic disease:",
+      "opts": [
+        "Anti-MDA5",
+        "Anti-Jo-1",
+        "Anti-Mi-2",
+        "Anti-SRP"
+      ],
+      "ans": 0,
+      "exp": "Anti-MDA5 (CADM-140) is associated with clinically amyopathic DM and rapidly progressive ILD.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "Most specific antibody for SLE is:",
+      "opts": [
+        "Anti-dsDNA/anti-Sm",
+        "ANA",
+        "Anti-histone",
+        "Anti-Ro"
+      ],
+      "ans": 0,
+      "exp": "Anti-dsDNA and anti-Sm are highly specific for SLE; ANA is sensitive but non-specific; anti-histone in drug-induced lupus.",
+      "source": "Cloud fallback",
+      "topic": "Connective tissue disorders"
+    },
+    {
+      "q": "A pearly papule with rolled borders and telangiectasia on the nose of an elderly man. Histology shows peripheral palisading with retraction clefts. Diagnosis:",
+      "opts": [
+        "Basal cell carcinoma",
+        "Squamous cell carcinoma",
+        "Sebaceous hyperplasia",
+        "Keratoacanthoma"
+      ],
+      "ans": 0,
+      "exp": "BCC: basaloid nests with peripheral palisading and stromal retraction; Hh pathway (PTCH1) mutations.",
       "source": "Cloud fallback",
       "topic": "Tumours"
     },
     {
-      "q": "Which marker is most specific for melanoma on immunohistochemistry?",
+      "q": "Which drug is approved for locally advanced BCC and acts by inhibiting smoothened?",
       "opts": [
-        "S-100",
-        "HMB-45 / SOX10 / Melan-A",
-        "Vimentin",
-        "CD34"
+        "Vismodegib",
+        "Imatinib",
+        "Vemurafenib",
+        "Pembrolizumab"
       ],
-      "ans": 1,
-      "exp": "S-100 is sensitive but not specific; SOX10, HMB-45 and Melan-A are more specific melanocytic markers.",
+      "ans": 0,
+      "exp": "Vismodegib/sonidegib inhibit smoothened in the Hedgehog pathway.",
       "source": "Cloud fallback",
       "topic": "Tumours"
     },
     {
-      "q": "Breslow thickness determines the surgical margin in melanoma. Recommended margin for a 1.5 mm invasive melanoma?",
+      "q": "Most important prognostic factor in localised cutaneous melanoma is:",
       "opts": [
-        "0.5 cm",
-        "1–2 cm",
-        "3 cm",
-        "5 cm"
+        "Breslow thickness",
+        "Clark level",
+        "Age",
+        "Site"
       ],
-      "ans": 1,
-      "exp": "Invasive melanoma 1.01–2 mm: 1–2 cm margin; >2 mm: 2 cm.",
+      "ans": 0,
+      "exp": "Breslow thickness (mm) is the most important prognostic factor in localized melanoma, and determines margins and SLNB.",
       "source": "Cloud fallback",
       "topic": "Tumours"
     },
     {
-      "q": "Which is first-line treatment for scabies in an adult in India, applied neck down?",
+      "q": "Most common subtype of melanoma in Indians, arising on palms and soles, is:",
       "opts": [
-        "Benzyl benzoate 25% lotion",
-        "Permethrin 5% cream",
-        "Lindane 1%",
-        "Crotamiton only"
+        "Acral lentiginous melanoma",
+        "Superficial spreading",
+        "Nodular melanoma",
+        "Lentigo maligna"
       ],
-      "ans": 1,
-      "exp": "Permethrin 5% cream is first line; ivermectin 200 mcg/kg is oral option.",
+      "ans": 0,
+      "exp": "Acral lentiginous melanoma is the commonest type in dark-skinned populations.",
       "source": "Cloud fallback",
-      "topic": "Parasitic infestations"
+      "topic": "Tumours"
     },
     {
-      "q": "Which of these is the commonly used keratolytic acid peel for superficial peeling in acne?",
+      "q": "Which of the following drugs is most commonly associated with Stevens-Johnson syndrome in patients of Han Chinese ancestry carrying HLA-B*1502?",
       "opts": [
-        "Phenol 88%",
-        "Salicylic acid 20–30%",
-        "TCA 50%",
-        "Croton oil"
+        "Carbamazepine",
+        "Allopurinol",
+        "Abacavir",
+        "Phenytoin"
       ],
-      "ans": 1,
-      "exp": "Salicylic acid (BHA) 20–30% is a superficial peel suited to acne and oily skin.",
-      "source": "Cloud fallback",
-      "topic": "Procedures"
-    },
-    {
-      "q": "Isotretinoin: which laboratory parameter is most important to monitor, alongside LFTs, due to its effect?",
-      "opts": [
-        "Serum creatinine",
-        "Fasting lipid profile",
-        "Serum calcium",
-        "Hemoglobin"
-      ],
-      "ans": 1,
-      "exp": "Isotretinoin raises triglycerides and cholesterol; check lipids and LFTs, plus pregnancy test in women.",
+      "ans": 0,
+      "exp": "HLA-B*1502 is associated with carbamazepine-induced SJS/TEN; HLA-B*5801 with allopurinol; HLA-B*5701 with abacavir hypersensitivity.",
       "source": "Cloud fallback",
       "topic": "Drugs"
     },
     {
-      "q": "Vitiligo patient with stable segmental lesion unresponsive to medical therapy. Best surgical option?",
+      "q": "Isotretinoin is teratogenic. Which is the most important laboratory monitoring during therapy?",
       "opts": [
-        "Dermabrasion",
-        "Melanocyte-keratinocyte transplantation",
-        "Chemical peel",
-        "Cryotherapy"
+        "Fasting lipid profile and liver function tests",
+        "Renal function only",
+        "Serum calcium",
+        "Complete blood count only"
       ],
-      "ans": 1,
-      "exp": "Stable vitiligo (≥6–12 months) is treated by melanocyte-keratinocyte transplant (non-cultured epidermal suspension) or punch/split-thickness grafts.",
+      "ans": 0,
+      "exp": "Isotretinoin causes hypertriglyceridaemia and transaminase elevation; pregnancy must be excluded before and during therapy.",
       "source": "Cloud fallback",
-      "topic": "Pigmentary disorders"
+      "topic": "Drugs"
     },
     {
-      "q": "Which layer of the epidermis contains Odland bodies (lamellar granules)?",
+      "q": "Which of the following is a feature of methotrexate toxicity and is prevented by folic acid supplementation?",
       "opts": [
-        "Stratum basale",
-        "Stratum granulosum",
-        "Stratum lucidum",
-        "Stratum corneum"
+        "Stomatitis and cytopenias",
+        "Hirsutism",
+        "Gingival hyperplasia",
+        "Hyperkalaemia"
       ],
-      "ans": 1,
-      "exp": "Lamellar granules in the stratum granulosum extrude lipids forming the barrier.",
+      "ans": 0,
+      "exp": "Methotrexate inhibits DHFR; folic acid reduces mucositis, GI and haematological toxicity.",
+      "source": "Cloud fallback",
+      "topic": "Drugs"
+    },
+    {
+      "q": "The enzyme deficient in xeroderma pigmentosum (classical group) is involved in:",
+      "opts": [
+        "Nucleotide excision repair",
+        "Base excision repair",
+        "Mismatch repair",
+        "Homologous recombination"
+      ],
+      "ans": 0,
+      "exp": "XP is due to defective nucleotide excision repair of UV-induced pyrimidine dimers, with high risk of skin cancers.",
       "source": "Cloud fallback",
       "topic": "Basic science"
-    },
-    {
-      "q": "Which keratin pair is mutated in epidermolysis bullosa simplex?",
-      "opts": [
-        "K1/K10",
-        "K5/K14",
-        "K6/K16",
-        "K8/K18"
-      ],
-      "ans": 1,
-      "exp": "EBS: K5/K14 mutations at basal layer; K1/K10 in epidermolytic ichthyosis.",
-      "source": "Cloud fallback",
-      "topic": "Basic science"
-    },
-    {
-      "q": "Which of the following is the typical inheritance and defect in Netherton syndrome?",
-      "opts": [
-        "AD, filaggrin",
-        "AR, SPINK5 (LEKTI)",
-        "X-linked, STS",
-        "AD, KRT10"
-      ],
-      "ans": 1,
-      "exp": "Netherton syndrome: AR SPINK5 mutation, ichthyosis linearis circumflexa, bamboo hair, atopy.",
-      "source": "Cloud fallback",
-      "topic": "Genodermatoses"
     }
   ]
 }
